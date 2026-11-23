@@ -109,6 +109,22 @@ TEMPLATES: Dict[str, Dict[str, Any]] = {
         ],
         "buttons": [],
     },
+    "info_gangguan": {
+            "name": "info_gangguan",
+            "description": "info_gangguan (Notifikasi gangguan ke pelanggan)",
+            "language_code": "id",
+            "phone_column": "Tlp",
+            "header_columns": [],
+            "body_columns": [
+                "Tanggal",
+                "Pukul",
+                "Wilayah",
+            ],
+            "currency_columns": [
+                "Nominal Pembayaran",
+            ],
+            "buttons": [],
+        },
 }
 
 
