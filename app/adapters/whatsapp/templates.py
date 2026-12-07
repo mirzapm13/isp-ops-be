@@ -125,6 +125,16 @@ TEMPLATES: Dict[str, Dict[str, Any]] = {
             ],
             "buttons": [],
         },
+        "2026_natal":{
+                "name": "2026_natal",
+                "description": "2026_natal (Ucapan Natal 2026 & Tahun Baru 2027)",
+                "language_code": "id",
+                "phone_column": "Tlp",
+                "header_columns": [],
+                "body_columns": [],
+                "currency_columns": [],
+                "buttons": [],
+            },
 }
 
 
